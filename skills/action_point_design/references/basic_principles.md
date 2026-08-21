@@ -4,7 +4,7 @@
 
 Let's start by taking a look at a sample Action Point key (using a dungeon room as a concrete example):
 
-> **AREA 15: CRYPTIC LIBRARY**
+> **AREA 15: CRYPTIC LIBRARY (Combat, Featured)**
 > 
 > *The room is of crimson and dark wood beneath a vaulted ceiling. A set of tall double doors, matching the ones you entered through, faces you on the opposite side of the room. A large pentagonal mahogany table stands in the center of the chamber. There are five large bookcases stuffed full of tomes and scrolls along the paneled walls. Sunlight streams in through bay windows with a built-in bench. The windows are leaded stained glass depicting a subtle pattern of golden florets.*
 >
@@ -28,9 +28,11 @@ Let's start by taking a look at a sample Action Point key (using a dungeon room 
 
 Looking at the Cryptic Library example above, we can see that it's broken down into four parts.
 
-First, the Action Point has a number and a name. The name is useful when you're running the adventure because it will, at a glance, remind you of the space's purpose and content.
+First, the Action Point has a number and name. The name is useful when you're running the adventure because it will, at a glance, remind you of the space's purpose and content. 
 
-Second, there is **boxed text**. This provides an initial description of the space. It can be either read verbatim to the players or summarized in your own words, but the key concept—if you'll pardon the pun—is that it provides the information that anyone entering the space would instantly perceive.
+Second the Action Point type and tier indicates what kind of scenario it is, and if this is a featured room or scenic room.  The type tells you what kind of scenario it is, falling into one of the RPG pillars:  combat, exploration, or role play.  Note it doesn't mean that a scene won't play out differently then the type dictates, as the party could decide to parly before attacking the monster.  What it means is that the scene starts as the indicated type, and what happens later depends on what the PC's do. The tier label indicates the level of importance of the action point in the adventure (featured or scenic).
+
+Third, there is **boxed text**. This provides an initial description of the space. It can be either read verbatim to the players or summarized in your own words, but the key concept—if you'll pardon the pun—is that it provides the information that anyone entering the space would instantly perceive.
 
 Immediately following the boxed text, you'll find any **reactive skill checks** for the space. These include information that, like the boxed text, would be instantly perceived by someone entering the space, but only if they succeed on the check. In this case, a Wisdom (Perception) check should be made to see if the PCs spot the hidden monster. There's also an Intelligence (History) check, because while anyone can notice the golden florets decorating the window, only someone with specialized knowledge will recognize their significance.
 
@@ -53,15 +55,18 @@ When the PCs have finished investigating the space, they can then choose an **ex
 > Because the goal of a written scenario is for it to be run for players, it's generally good practice to keep the Action Point key focused on what the PCs can discover and interact with. In some cases, however, there will be clarifying details or background information that may be useful for the GM running the scenario—e.g., what the strange footprints the PCs have discovered belong to—but do not have a clear mechanism, at least for the moment, by which the PCs can discover them.
 > I've found it useful to clearly separate this information from the rest of the key using the "GM Notes" tag. They are best kept brief. If, as you start designing your own scenarios, you find your key becoming overwhelmed by lengthy background information, see if there's a way you can reframe that material so that the PCs can discover it. After all, if the players can never learn something, does it really exist?
 
-## 2. Creating the Elements of an Action Point
 
-While working on your scenario key, use the format described above for each space:
+## 2. Keying an Action Point
+
+While working on your action point key, use the format described above:
 
 * The space's **name**, a quick reminder of the space's purpose and content
-* **Boxed text**, an initial description of the space
+* The space's **type** and **tier**.
+* **Boxed text**, an initial awesome description of the space
 * **Reactive skill checks**, providing additional description in response to a skill check
 * **Elements**, describing contents of the space in detail
 
+### 2.1. Name, Type, and Tier
 This format gives you a container to pour your ideas into and tries to give you the tools to organize your notes so that they can be easily referenced and used while playing the game. But you shouldn't feel constrained by it. For example, if there's a space that doesn't have any reactive skill checks in it, don't feel like you need to force one in. You definitely don't.
 
 In keying the scenario, it can be useful to think in terms of featured spaces and scenic spaces. A good rule of thumb, in fact, is to have a roughly even split between the two.
@@ -98,11 +103,11 @@ You can perhaps think of them as "empty spaces," but I find this label to be mor
 
 These spaces offer a moment of appreciation or analysis, after which the PCs can quickly move on, because while scenic spaces aren't necessarily empty, what they provide is negative space—a contrast to the featured spaces; a moment of calm to emphasize the frenetic chase; the unsurprising baseline that allows true surprise to exist. If every time the PCs opened a door or turned a corner there was something shocking or amazing behind it, the players would quickly grow numb to the experience. You need the quiet to give meaning to the loud, and that's what scenic spaces offer.
 
-### 2.1. Awesome Descriptions
+### 2.2. Awesome Descriptions
 
 Whether a space is featured, scenic, or maybe somewhere in between, you'll need to describe it. There are a few rules of thumb I find useful when trying to create **awesome descriptions**.
 
-#### 2.1.1. Three of Five
+#### 2.2.1. Three of Five
 Think about your five senses. Try to include at least three of them in your descriptions. Sight is a gimme and Taste will rarely apply (although sometimes you can taste the air), so that means picking a couple out of Hearing, Smell, and Touch. (It can be useful to remember that you don't actually have to touch something to intuit what it might feel like if you did. Touch can also include things like wind and temperature.)
 
 Including the full sensorium of the characters will help to immerse the players in the game world. If you feel like getting fancy, consider other senses, such as:
@@ -115,13 +120,24 @@ Including the full sensorium of the characters will help to immerse the players 
 
 You can get a lot of mileage here by just listing things in the scene—a wardrobe, a bookshelf, a goblin—and dropping a descriptive tag on each one while following the Three of Five rule.
 
-#### 2.1.2. Two Cool Details
+#### 2.2.2. Two Cool Details
 Try to include two irrelevant-but-cool details. These are details that aren't essential to the encounter or space or NPC, but are still nifty and distinct. It's the broken cuckoo clock in the corner, the slightly noxious odor with no identifiable source, the graffiti scrawled on the wall, or the bioluminescent fungus.
 
 These "superfluous" details help the world feel like a real place, a place where people live and things exist that aren't centered on the PCs' experience. Plus, you never know when a clever player will find some insanely creative way to use these details to add something truly special to the game.
 
-#### 2.1.3. Three-by-Three
-By rule of thumb, each featured space should have three elements. Describe each of those elements with at least three details. (So it's not just "a bookshelf." It's a "tall bookshelf in the corner, its shelves crammed with scrolls and books.")
+### 2.3. Elements
+
+#### 2.3.1. Reactive Skill Check Elements
+Try to include two to three reactive skill checks that can provide additional flavor for the space, but are not absolutely required for the PCs to make progress in the scenario. These are skill checks that will reward the players for their creativity, or investment in their skills,  and provide additional details that give the room abience.
+
+Beyond flavor and ambience, reactive skill check are also used to alert the party to potential dangers or challenges.  Look at the example above, where a Wisdom (Perception) check alerts the party to the fact that there may be creatures hiding in the space.  That information might not be essential to the scenario's success, but it's certainly useful for the party to have.  Without that skill check, the party would be walking into the space blind, and they'd be at a disadvantage if they were to encounter creatures in the space.  Othere tip-offs these skill checks can provide are related to:
+
+* Existence and nature of a trap
+* A hidden passage
+* A hidding NPC or creature that can lead to a social encounter.
+
+#### 2.3.2. Interactive Elements (3x3)
+By rule of thumb, each featured space should have three interactive elements. Describe each of those elements with at least three details. (So it's not just "a bookshelf." It's a "tall bookshelf in the corner, its shelves crammed with scrolls and books.")
 
 For a scenic space, you can simplify this down a bit by just including three details total—either of the space in general if it's relatively barren, or of its primary point of interest. Whatever works.
 
@@ -129,7 +145,7 @@ More so than the other guidelines I'm suggesting here, this one is likely to lea
 
 All of this is an art, not a science.
 
-### 2.2. Space & Exits
+### 2.4. Space & Exits
 
 There are a couple of essential substrates when describing Action Points. First, you need to establish the scale and nature of the space. You'll likely find that this needs to happen at or near the beginning of your description, providing a blank slate that you—and your players' imaginations—will fill with each additional element you detail.
 
@@ -141,13 +157,13 @@ Second, make sure you mention all the exits from the space. Remember that the co
 
 For clarity, I recommend grouping all the exits together—whether it's doors in a building ("There's a set of double doors on the far side of the room, an archway to the right, and a little tiny door—only about three feet high—on your left") or trails in the wilderness ("the trail continues north, while the creek steers east"). I've found it usually works best to either incorporate these into the description of the space's layout ("You see a large room with a door on the opposite side") or to list them at the end of your description, where recency bias will help your players keep track of their options.
 
-### 2.3. Keep it Pithy
+### 2.5. Keep it Pithy
 
 Having just dropped a big ol' list of things to include in your descriptions—cool details and exits and space layouts and three-by-three and three of five—it's a good time to paradoxically point out that length is your enemy when it comes to space descriptions. Players have a limited attention span, they can only keep track of so many things at one time, and, most importantly, they want to be *doing something*, not listening to exposition. In fact, the more effective and evocative your descriptions are, the *more* your players will be champing at the bit to start doing stuff in response to them. (That's kind of the whole goal of an awesome space description.)
 
 So keep it pithy. What you want is a handful of evocative images, providing just enough seed and scaffold that the players will perform creative closure and conjure the totality of the scene in their own minds. (If I describe "bookshelves crammed with tomes and scrolls," I don't need to describe every book. Each player will fill those shelves all by themselves.) This not only prevents the players from "tuning out" a long description, but the act of closure itself will draw them into and immerse them in the game. They become silent partners in the creation of the world, and thus become invested in it and captured by it.
 
-### 2.4. Out of the Box Descriptions
+### 2.6. Out of the Box Descriptions
 
 The trap of boxed text is that it can create a subconscious belief that you describe a space up front and then, after that, the players are just taking actions within the pre-established environment.
 
